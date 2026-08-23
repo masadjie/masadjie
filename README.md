@@ -1,36 +1,39 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31&height=220&section=header&text=Adjie%20Kurniawan&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Fullstack%20%7C%20Mobile%20Engineer%20%7C%20GovTech%20Specialist&descFontSize=18&descFontAlignY=62" width="100%" />
-</div>
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=6,12,18,24,30&height=210&section=header&text=Adjie%20Kurniawan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=%20Fullstack%20%7C%20Mobile%20Engineer%20%7C%20GovTech%20Specialist%20&descFontSize=16&descFontAlignY=64" width="100%" />
 
-<div align="center">
-  <a href="https://instagram.com/adjie.apk" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://facebook.com/adjie.apk" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://linkedin.com/in/masadjie" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/masadjie">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <p align="center">
+    <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions;Building+SIKEPO+Mobile+Ecosystem;Security-First+%7C+Performance-Obsessed"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions;Building+SIKEPO+Mobile+Ecosystem;Security-First+%7C+Performance-Obsessed" alt="Typing SVG" /></a>
+  </p>
+
+  <p align="center">
+    <a href="https://instagram.com/adjie.apk" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    &nbsp;
+    <a href="https://facebook.com/adjie.apk" target="_blank">
+      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    </a>
+    &nbsp;
+    <a href="https://linkedin.com/in/masadjie" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/masadjie">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
 </div>
 
 <br/>
 
-### 👨‍💻 Tentang Saya
+### 👨‍💻 Profil & Visi Teknis
 
-```javascript
-const adjieKurniawan = {
-    pronouns: "he/him",
-    role: "Fullstack & Mobile Software Engineer",
-    focus: ["GovTech Enterprise Solutions", "Mobile App Security", "Scalable Microservices"],
-    currentWork: "Engineering SIKEPO Mobile ecosystem for Aceh Tamiang Regency",
-    traits: ["Clean Architecture", "Defense-in-Depth Security", "Performance-Obsessed"],
-    funFact: "I love turning complex public sector challenges into seamless digital experiences."
-};
-```
+> *"Membangun ekosistem perangkat lunak sektor publik yang tangguh, aman, dan berkinerja tinggi melalui arsitektur berlapis dan rekayasa biometrik modern."*
+
+- 🏛️ **Spesialisasi**: GovTech Enterprise Platforms, Mobile Application Security & High-Concurreny APIs.
+- 🚀 **Proyek Utama**: Membangun & mengelola ekosistem **SIKEPO Mobile** (Android, iOS & Core API Gateway) Pemerintah Kabupaten Aceh Tamiang.
+- 🛡️ **Fokus Keamanan**: *Runtime Application Self-Protection (RASP)*, On-Device Biometric Face Recognition, Geofencing Poligon & Kriptografi AES-256 SCrypt.
+- ⚡ **Etos Kerja**: *Clean Code, Zero-Trust Architecture, Defense-in-Depth.*
 
 ---
 
