@@ -103,19 +103,15 @@ const adjieKurniawan = {
 
 ---
 
-### 📊 Statistik & Aktivitas GitHub
+### 📊 Statistik & Bahasa Pemrograman
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=masadjie&show_icons=true&theme=tokyonight&border_radius=10&include_all_commits=true&count_private=true&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=masadjie&layout=compact&theme=tokyonight&border_radius=10&langs_count=6&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=masadjie&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masadjie&theme=tokyonight" alt="Most Commit Language" />
 </div>
 
-<div align="center" style="margin-top: 14px;">
-  <img src="https://streak-stats.demolab.com?user=masadjie&theme=tokyonight&border_radius=10&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center" style="margin-top: 14px;">
-  <img src="https://github-profile-trophy.vercel.app/?username=masadjie&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+<div align="center" style="margin-top: 12px;">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=masadjie&theme=tokyonight" alt="GitHub Stats Summary" />
 </div>
 
 ---
