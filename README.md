@@ -103,20 +103,19 @@ const adjieKurniawan = {
 
 ---
 
-### 📊 Aktivitas & Kontribusi GitHub
+### 📊 Statistik & Aktivitas GitHub
 
 <div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=masadjie&theme=tokyonight" alt="GitHub Profile Details" />
+</div>
+
+<div align="center" style="margin-top: 12px;">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=masadjie&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masadjie&theme=tokyonight" alt="Most Commit Language" />
+</div>
+
+<div align="center" style="margin-top: 12px;">
   <img src="https://github-profile-trophy.vercel.app/?username=masadjie&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</div>
-
-<div align="center" style="margin-top: 16px;">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=masadjie&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Adjie's Contribution Graph" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </div>
 
 ---
