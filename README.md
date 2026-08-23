@@ -6,11 +6,11 @@
   <a href="https://instagram.com/adjie.apk" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <a href="https://facebook.com/adjie.apk" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
   <a href="https://linkedin.com/in/masadjie" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:masadjie@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/masadjie">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -105,14 +105,18 @@ const adjieKurniawan = {
 
 ### 📊 Statistik & Aktivitas GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=masadjie&show_icons=true&theme=tokyonight&border_radius=10&include_all_commits=true&count_private=true" alt="Adjie's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=masadjie&layout=compact&theme=tokyonight&border_radius=10&langs_count=8" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=masadjie&theme=tokyonight" alt="GitHub Profile Details" />
+</div>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=masadjie&theme=tokyonight&border_radius=10" alt="GitHub Streak" />
-</p>
+<div align="center" style="margin-top: 12px;">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=masadjie&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masadjie&theme=tokyonight" alt="Most Commit Language" />
+</div>
+
+<div align="center" style="margin-top: 12px;">
+  <img src="https://github-profile-trophy.vercel.app/?username=masadjie&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+</div>
 
 ---
 
