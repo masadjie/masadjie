@@ -3,7 +3,10 @@
 </div>
 
 <div align="center">
-  <a href="https://linkedin.com/in/masadjie">
+  <a href="https://instagram.com/adjie.apk" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://linkedin.com/in/masadjie" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:masadjie@gmail.com">
@@ -100,16 +103,16 @@ const adjieKurniawan = {
 
 ---
 
-### 📊 Statistik GitHub
+### 📊 Statistik & Aktivitas GitHub
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=masadjie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=masadjie&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=masadjie&show_icons=true&theme=tokyonight&border_radius=10&include_all_commits=true&count_private=true" alt="Adjie's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=masadjie&layout=compact&theme=tokyonight&border_radius=10&langs_count=8" alt="Top Languages" />
+</p>
 
-<div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=masadjie&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=masadjie&theme=tokyonight&border_radius=10" alt="GitHub Streak" />
+</p>
 
 ---
 
