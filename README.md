@@ -75,6 +75,57 @@
 
 ---
 
+### 🧩 Produk Open Source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://masadjie.github.io/djie-cast/"><img src="https://masadjie.github.io/djie-cast/assets/icon.png" width="96" alt="Djie Cast" /></a>
+      </p>
+      <h3 align="center">Djie Cast</h3>
+      <p align="center"><b>Android & iPhone mirroring untuk Mac</b></p>
+      <p align="center">
+        Mirror, kontrol, dan kelola file HP langsung dari Mac — USB atau Wi-Fi, simulator iPhone, emulator Android, sampai remote desktop. Satu klik, tanpa terminal.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+        <img src="https://img.shields.io/badge/scrcpy-34A853?style=flat-square&logo=android&logoColor=white" />
+        <img src="https://img.shields.io/github/v/release/masadjie/djie-cast?style=flat-square&label=rilis&color=4f45e6" />
+      </p>
+      <p align="center">
+        <a href="https://masadjie.github.io/djie-cast/"><img src="https://img.shields.io/badge/Website-4f45e6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+        <a href="https://github.com/masadjie/djie-cast/releases/latest"><img src="https://img.shields.io/badge/Download_untuk_Mac-111827?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://masadjie.github.io/djie-shell/"><img src="https://masadjie.github.io/djie-shell/assets/brand/icon-512.png" width="96" alt="Djie Shell" /></a>
+      </p>
+      <h3 align="center">Djie Shell</h3>
+      <p align="center"><b>SSH client & SFTP native untuk Mac</b></p>
+      <p align="center">
+        Semua server dalam satu terminal: multi-host, SFTP drag & drop, keychain SSH, port forwarding, snippet, dan sync terenkripsi end-to-end lewat Google Drive.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/XChaCha20-0F766E?style=flat-square&logo=letsencrypt&logoColor=white" />
+        <img src="https://img.shields.io/github/v/release/masadjie/djie-shell?style=flat-square&label=rilis&color=3fd0b4" />
+      </p>
+      <p align="center">
+        <a href="https://masadjie.github.io/djie-shell/"><img src="https://img.shields.io/badge/Website-3fd0b4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+        <a href="https://github.com/masadjie/djie-shell/releases/latest"><img src="https://img.shields.io/badge/Download_untuk_Mac-111827?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Gratis, tanpa iklan, open source (MIT) — dibuat untuk dipakai sehari-hari.</sub></p>
+
+---
+
 ### 🚀 Sorotan Proyek (Featured Projects)
 
 <table>
