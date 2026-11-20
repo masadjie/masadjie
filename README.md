@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:1E3A8A,100:3FD0B4&height=220&section=header&text=Adjie%20Kurniawan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%26%20Mobile%20Engineer%20%C2%B7%20GovTech%20%C2%B7%20Open%20Source%20Maker&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Adjie Kurniawan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:1E3A8A,100:3FD0B4&height=220&section=header&text=Adjie%20Kurniawan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20Mobile%20Engineer%20%C2%B7%20GovTech%20%C2%B7%20Open%20Source%20Maker&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Adjie Kurniawan" />
 
 <a href="https://github.com/masadjie"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=3FD0B4&center=true&vCenter=true&width=620&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions+%C2%B7+SIKEPO+Mobile;Membangun+Djie+Shell+%26+Djie+Cast;Security-first+%C2%B7+Performance-obsessed" alt="Typing SVG" /></a>
 
