@@ -1,175 +1,134 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=6,12,18,24,30&height=210&section=header&text=Adjie%20Kurniawan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=%20Fullstack%20%7C%20Mobile%20Engineer%20%7C%20GovTech%20Specialist%20&descFontSize=16&descFontAlignY=64" width="100%" />
 
-  <p align="center">
-    <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions;Building+SIKEPO+Mobile+Ecosystem;Security-First+%7C+Performance-Obsessed"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions;Building+SIKEPO+Mobile+Ecosystem;Security-First+%7C+Performance-Obsessed" alt="Typing SVG" /></a>
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:1E3A8A,100:3FD0B4&height=220&section=header&text=Adjie%20Kurniawan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%26%20Mobile%20Engineer%20%C2%B7%20GovTech%20%C2%B7%20Open%20Source%20Maker&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Adjie Kurniawan" />
 
-  <p align="center">
-    <a href="https://instagram.com/adjie.apk" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-    &nbsp;
-    <a href="https://facebook.com/adjie.apk" target="_blank">
-      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-    </a>
-    &nbsp;
-    <a href="https://linkedin.com/in/masadjie" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/masadjie">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-</div>
+<a href="https://github.com/masadjie"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=3FD0B4&center=true&vCenter=true&width=620&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions+%C2%B7+SIKEPO+Mobile;Membangun+Djie+Shell+%26+Djie+Cast;Security-first+%C2%B7+Performance-obsessed" alt="Typing SVG" /></a>
 
-<br/>
-
-### 👨‍💻 Profil & Visi Teknis
-
-> *"Membangun ekosistem perangkat lunak sektor publik yang tangguh, aman, dan berkinerja tinggi melalui arsitektur berlapis dan rekayasa biometrik modern."*
-
-- 🏛️ **Spesialisasi**: GovTech Enterprise Platforms, Mobile Application Security & High-Concurreny APIs.
-- 🚀 **Proyek Utama**: Membangun & mengelola ekosistem **SIKEPO Mobile** (Android, iOS & Core API Gateway) Pemerintah Kabupaten Aceh Tamiang.
-- 🛡️ **Fokus Keamanan**: *Runtime Application Self-Protection (RASP)*, On-Device Biometric Face Recognition, Geofencing Poligon & Kriptografi AES-256 SCrypt.
-- ⚡ **Etos Kerja**: *Clean Code, Zero-Trust Architecture, Defense-in-Depth.*
-
----
-
-### 🛠️ Keahlian & Tech Stack
-
-<div align="left">
-
-#### 📱 Mobile Development
-![Android](https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-#### 🌐 Backend & API Architecture
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-#### 🗄️ Database & Caching
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-#### 🔒 Keamanan, DevOps & Tools
-![Security](https://img.shields.io/badge/App_Security-00838F?style=for-the-badge&logo=auth0&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+<a href="https://linkedin.com/in/masadjie"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/adjie.apk"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://facebook.com/adjie.apk"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://masadjie.github.io/djie-shell/"><img src="https://img.shields.io/badge/Djie_Shell-3FD0B4?style=for-the-badge&logo=gnubash&logoColor=0B1220" alt="Djie Shell" /></a>
+<a href="https://masadjie.github.io/djie-cast/"><img src="https://img.shields.io/badge/Djie_Cast-4F46E5?style=for-the-badge&logo=airplayvideo&logoColor=white" alt="Djie Cast" /></a>
 
 </div>
 
----
+<br />
 
-### 🧩 Produk Open Source
+## 👋 Halo, saya Adjie
+
+> *Membangun ekosistem perangkat lunak sektor publik yang tangguh, aman, dan berkinerja tinggi — lewat arsitektur berlapis dan rekayasa biometrik modern.*
+
+<table>
+  <tr>
+    <td>🏛️ <b>Instansi</b></td>
+    <td>ASN · Dinas Komunikasi, Informatika & Persandian Kab. Aceh Tamiang</td>
+  </tr>
+  <tr>
+    <td>🚀 <b>Proyek utama</b></td>
+    <td>Ekosistem <b>SIKEPO Mobile</b> — Android, iOS & Core API Gateway Pemkab Aceh Tamiang</td>
+  </tr>
+  <tr>
+    <td>🧩 <b>Open source</b></td>
+    <td><a href="https://github.com/masadjie/djie-shell"><b>Djie Shell</b></a> (SSH client Mac & Windows) · <a href="https://github.com/masadjie/djie-cast"><b>Djie Cast</b></a> (mirroring HP ke Mac)</td>
+  </tr>
+  <tr>
+    <td>🛡️ <b>Fokus keamanan</b></td>
+    <td>Runtime Application Self-Protection (RASP), biometrik wajah on-device, geofencing poligon, kriptografi AES-256 & XChaCha20</td>
+  </tr>
+  <tr>
+    <td>⚡ <b>Prinsip</b></td>
+    <td><i>Clean code · Zero-trust architecture · Defense-in-depth</i></td>
+  </tr>
+</table>
+
+## 🧩 Produk Open Source
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p align="center">
-        <a href="https://masadjie.github.io/djie-cast/"><img src="https://masadjie.github.io/djie-cast/assets/icon.png" width="96" alt="Djie Cast" /></a>
+      <a href="https://masadjie.github.io/djie-shell/"><img src="https://masadjie.github.io/djie-shell/assets/screens/hosts.jpg" alt="Djie Shell" width="100%" /></a>
+      <h3>
+        <img src="https://masadjie.github.io/djie-shell/assets/brand/icon-512.png" width="28" align="top" alt="" />
+        <a href="https://github.com/masadjie/djie-shell">Djie Shell</a>
+      </h3>
+      <p><b>SSH client native untuk Mac & Windows.</b> Terminal multi-host, SFTP dengan editor bawaan, database ala phpMyAdmin, server lokal (Apache/Nginx + PHP, MySQL, PostgreSQL, MongoDB), berbagi host ke tim, dan sync terenkripsi end-to-end.</p>
+      <p>
+        <img src="https://img.shields.io/github/v/release/masadjie/djie-shell?style=flat-square&label=rilis&color=3FD0B4" alt="Rilis" />
+        <img src="https://img.shields.io/github/stars/masadjie/djie-shell?style=flat-square&color=3FD0B4" alt="Stars" />
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WinUI 3" />
       </p>
-      <h3 align="center">Djie Cast</h3>
-      <p align="center"><b>Android & iPhone mirroring untuk Mac</b></p>
-      <p align="center">
-        Mirror, kontrol, dan kelola file HP langsung dari Mac — USB atau Wi-Fi, simulator iPhone, emulator Android, sampai remote desktop. Satu klik, tanpa terminal.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" />
-        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
-        <img src="https://img.shields.io/badge/scrcpy-34A853?style=flat-square&logo=android&logoColor=white" />
-        <img src="https://img.shields.io/github/v/release/masadjie/djie-cast?style=flat-square&label=rilis&color=4f45e6" />
-      </p>
-      <p align="center">
-        <a href="https://masadjie.github.io/djie-cast/"><img src="https://img.shields.io/badge/Website-4f45e6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-        <a href="https://github.com/masadjie/djie-cast/releases/latest"><img src="https://img.shields.io/badge/Download_untuk_Mac-111827?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      <p>
+        <a href="https://github.com/masadjie/djie-shell/releases/latest/download/Djie-Shell-macOS.dmg"><img src="https://img.shields.io/badge/Download_Mac-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Download untuk Mac" /></a>
+        <a href="https://github.com/masadjie/djie-shell/releases/latest/download/Djie-Shell-Windows-x64-Setup.exe"><img src="https://img.shields.io/badge/Download_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download untuk Windows" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <p align="center">
-        <a href="https://masadjie.github.io/djie-shell/"><img src="https://masadjie.github.io/djie-shell/assets/brand/icon-512.png" width="96" alt="Djie Shell" /></a>
+      <a href="https://masadjie.github.io/djie-cast/"><img src="https://masadjie.github.io/djie-cast/assets/android-dark.jpg" alt="Djie Cast" width="100%" /></a>
+      <h3>
+        <img src="https://masadjie.github.io/djie-cast/assets/icon.png" width="28" align="top" alt="" />
+        <a href="https://github.com/masadjie/djie-cast">Djie Cast</a>
+      </h3>
+      <p><b>Mirroring Android & iPhone ke Mac.</b> Mirror, kontrol, dan kelola file HP langsung dari Mac — USB atau Wi-Fi, simulator iPhone, emulator Android, sampai remote desktop. Satu klik, tanpa terminal.</p>
+      <p>
+        <img src="https://img.shields.io/github/v/release/masadjie/djie-cast?style=flat-square&label=rilis&color=4F46E5" alt="Rilis" />
+        <img src="https://img.shields.io/github/stars/masadjie/djie-cast?style=flat-square&color=4F46E5" alt="Stars" />
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/scrcpy-34A853?style=flat-square&logo=android&logoColor=white" alt="scrcpy" />
       </p>
-      <h3 align="center">Djie Shell</h3>
-      <p align="center"><b>SSH client & SFTP native untuk Mac</b></p>
-      <p align="center">
-        Semua server dalam satu terminal: multi-host, SFTP drag & drop, keychain SSH, port forwarding, snippet, dan sync terenkripsi end-to-end lewat Google Drive.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white" />
-        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-        <img src="https://img.shields.io/badge/XChaCha20-0F766E?style=flat-square&logo=letsencrypt&logoColor=white" />
-        <img src="https://img.shields.io/github/v/release/masadjie/djie-shell?style=flat-square&label=rilis&color=3fd0b4" />
-      </p>
-      <p align="center">
-        <a href="https://masadjie.github.io/djie-shell/"><img src="https://img.shields.io/badge/Website-3fd0b4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-        <a href="https://github.com/masadjie/djie-shell/releases/latest"><img src="https://img.shields.io/badge/Download_untuk_Mac-111827?style=for-the-badge&logo=apple&logoColor=white" /></a>
+      <p>
+        <a href="https://github.com/masadjie/djie-cast/releases/latest"><img src="https://img.shields.io/badge/Download_Mac-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Download untuk Mac" /></a>
+        <a href="https://masadjie.github.io/djie-cast/"><img src="https://img.shields.io/badge/Website-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
       </p>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Gratis, tanpa iklan, open source (MIT) — dibuat untuk dipakai sehari-hari.</sub></p>
+<p align="center"><sub>Gratis · tanpa iklan · open source (MIT) — dibuat untuk dipakai sehari-hari.</sub></p>
 
----
+## 🚀 Proyek Lain
 
-### 🚀 Sorotan Proyek (Featured Projects)
+| Proyek | Tentang | Stack |
+|---|---|---|
+| 🏛️ **SIKEPO Mobile** | Presensi & kinerja ASN Kab. Aceh Tamiang: geofencing poligon, face recognition & liveness on-device, enkripsi AES-256 | Android · iOS · Node.js |
+| 🛡️ **Master RBAC API** | Engine Role-Based Access Control: arsitektur modular, JWT berjenjang, hierarki permission dinamis | Express · MongoDB · JWT |
+| 🚦 [**Nusantara Traffic Vision**](https://github.com/masadjie/cctv-medan-ai) | Platform computer vision edge AI untuk ATCS / CCTV lalu lintas multi-kota di Indonesia | JavaScript · AI |
+| 📚 [**UT Learning Book**](https://github.com/masadjie/ut-learning-book) | Pengambil halaman resolusi tinggi & ekspor dokumen untuk bahan ajar Universitas Terbuka | JavaScript |
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🏛️ SIKEPO Mobile Ecosystem</h3>
-      <p align="center">
-        Platform Presensi & Kinerja ASN Kabupaten Aceh Tamiang berbasis Geofencing Poligon, Biometrik AI Face Recognition & Liveness, serta integrasi enkripsi data AES-256 SCrypt.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Android-Java-green" />
-        <img src="https://img.shields.io/badge/iOS-Swift-orange" />
-        <img src="https://img.shields.io/badge/Backend-Node.js-blue" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🛡️ Master RBAC API</h3>
-      <p align="center">
-        Enterprise Role-Based Access Control API Engine dengan arsitektur modular, otentikasi JWT berjenjang, dan manajemen hierarki permission dinamis.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Express.js-Node-brightgreen" />
-        <img src="https://img.shields.io/badge/Database-MongoDB-green" />
-        <img src="https://img.shields.io/badge/Security-JWT-red" />
-      </p>
-    </td>
-  </tr>
-</table>
+## 🛠️ Tech Stack
 
----
+<p align="center">
+  <b>Mobile</b><br />
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,swift,flutter&theme=dark" alt="Mobile" />
+</p>
+<p align="center">
+  <b>Backend & API</b><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,js,php,laravel,rust&theme=dark" alt="Backend" />
+</p>
+<p align="center">
+  <b>Database</b><br />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb&theme=dark" alt="Database" />
+</p>
+<p align="center">
+  <b>DevOps & Tools</b><br />
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions&theme=dark" alt="DevOps" />
+</p>
 
-### 📊 Statistik & Bahasa Pemrograman
+## 📊 Aktivitas GitHub
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=masadjie&theme=tokyonight" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masadjie&theme=tokyonight" alt="Most Commit Language" />
-</div>
-
-<div align="center" style="margin-top: 12px;">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=masadjie&theme=tokyonight" alt="GitHub Stats Summary" />
-</div>
-
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=masadjie&theme=tokyonight" height="165" alt="Statistik GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=masadjie&theme=tokyonight" height="165" alt="Bahasa terbanyak" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=masadjie&theme=tokyonight&hide_border=true&background=1A1B27" height="165" alt="GitHub streak" />
+</p>
 
 <div align="center">
-  <sub>Dibuat dengan ❤️ & dedikasi tinggi oleh <a href="https://github.com/masadjie">Adjie Kurniawan</a>.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3FD0B4,55:1E3A8A,100:0B1220&height=110&section=footer" width="100%" alt="" />
+
+<sub>Dibuat dengan ❤️ di Aceh Tamiang · <a href="https://github.com/masadjie">@masadjie</a></sub>
+
 </div>
