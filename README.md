@@ -31,11 +31,7 @@
   </tr>
   <tr>
     <td>🧩 <b>Open source</b></td>
-    <td><a href="https://github.com/masadjie/djie-shell"><b>Djie Shell</b></a> (SSH client Mac, Windows & Linux) · <a href="https://github.com/masadjie/djie-cast"><b>Djie Cast</b></a> (mirroring HP ke Mac) · <a href="https://github.com/masadjie/djie-clean"><b>Djie Clean</b></a> (pembersih & perawatan Mac)</td>
-  </tr>
-  <tr>
-    <td>📺 <b>Terbaru</b></td>
-    <td><a href="https://github.com/masadjie/djie-tv"><b>Djie TV</b></a> (launcher untuk TV Android, versi beta)</td>
+    <td><a href="https://github.com/masadjie/djie-shell"><b>Djie Shell</b></a> (SSH client Mac, Windows & Linux) · <a href="https://github.com/masadjie/djie-cast"><b>Djie Cast</b></a> (mirroring HP ke Mac) · <a href="https://github.com/masadjie/djie-clean"><b>Djie Clean</b></a> (pembersih & perawatan Mac) · <a href="https://github.com/masadjie/djie-tv"><b>Djie TV</b></a> (launcher untuk TV Android)</td>
   </tr>
   <tr>
     <td>🛡️ <b>Fokus keamanan</b></td>
@@ -47,7 +43,7 @@
   </tr>
 </table>
 
-## 🧩 Produk Djie
+## 🧩 Produk Open Source
 
 <table>
   <tr>
@@ -131,7 +127,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>Gratis dan dibuat untuk dipakai sehari-hari. Djie Shell, Djie Cast, dan Djie Clean open source (MIT).</sub></p>
+<p align="center"><sub>Gratis · tanpa iklan · open source (MIT) — dibuat untuk dipakai sehari-hari.</sub></p>
 
 ## 🚀 Proyek Lain
 
