@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:1E3A8A,100:3FD0B4&height=220&section=header&text=Adjie%20Kurniawan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20Mobile%20Engineer%20%C2%B7%20GovTech%20%C2%B7%20Open%20Source%20Maker&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Adjie Kurniawan" />
 
-<a href="https://github.com/masadjie"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=3FD0B4&center=true&vCenter=true&width=620&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions+%C2%B7+SIKEPO+Mobile;Membangun+Djie+Shell%2C+Djie+Cast+%26+Djie+Clean;Security-first+%C2%B7+Performance-obsessed" alt="Typing SVG" /></a>
+<a href="https://github.com/masadjie"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=3FD0B4&center=true&vCenter=true&width=620&lines=Fullstack+%26+Mobile+Software+Engineer;GovTech+Enterprise+Solutions+%C2%B7+SIKEPO+Mobile;Membangun+Djie+Shell%2C+Djie+Cast%2C+Djie+Clean+%26+Djie+TV;Security-first+%C2%B7+Performance-obsessed" alt="Typing SVG" /></a>
 
 <a href="https://linkedin.com/in/masadjie"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://instagram.com/adjie.apk"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -10,6 +10,7 @@
 <a href="https://masadjie.github.io/djie-shell/"><img src="https://img.shields.io/badge/Djie_Shell-3FD0B4?style=for-the-badge&logo=gnubash&logoColor=0B1220" alt="Djie Shell" /></a>
 <a href="https://masadjie.github.io/djie-cast/"><img src="https://img.shields.io/badge/Djie_Cast-4F46E5?style=for-the-badge&logo=airplayvideo&logoColor=white" alt="Djie Cast" /></a>
 <a href="https://masadjie.github.io/djie-clean/"><img src="https://img.shields.io/badge/Djie_Clean-C026D3?style=for-the-badge&logo=apple&logoColor=white" alt="Djie Clean" /></a>
+<a href="https://masadjie.github.io/djie-tv/"><img src="https://img.shields.io/badge/Djie_TV-E0784A?style=for-the-badge&logo=androidtv&logoColor=white" alt="Djie TV" /></a>
 
 </div>
 
@@ -33,6 +34,10 @@
     <td><a href="https://github.com/masadjie/djie-shell"><b>Djie Shell</b></a> (SSH client Mac, Windows & Linux) · <a href="https://github.com/masadjie/djie-cast"><b>Djie Cast</b></a> (mirroring HP ke Mac) · <a href="https://github.com/masadjie/djie-clean"><b>Djie Clean</b></a> (pembersih & perawatan Mac)</td>
   </tr>
   <tr>
+    <td>📺 <b>Terbaru</b></td>
+    <td><a href="https://github.com/masadjie/djie-tv"><b>Djie TV</b></a> (launcher untuk TV Android, versi beta)</td>
+  </tr>
+  <tr>
     <td>🛡️ <b>Fokus keamanan</b></td>
     <td>Runtime Application Self-Protection (RASP), biometrik wajah on-device, geofencing poligon, kriptografi AES-256 & XChaCha20</td>
   </tr>
@@ -42,7 +47,7 @@
   </tr>
 </table>
 
-## 🧩 Produk Open Source
+## 🧩 Produk Djie
 
 <table>
   <tr>
@@ -89,11 +94,9 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://masadjie.github.io/djie-clean/"><img src="https://masadjie.github.io/djie-clean/assets/screens/smart-scan.jpg" alt="Djie Clean" width="100%" /></a>
-    </td>
-    <td width="50%" valign="top">
       <h3>
         <img src="https://masadjie.github.io/djie-clean/assets/brand/icon-512.png" width="28" align="top" alt="" />
-        <a href="https://github.com/masadjie/djie-clean">Djie Clean</a> <sup>BARU</sup>
+        <a href="https://github.com/masadjie/djie-clean">Djie Clean</a>
       </h3>
       <p><b>Pembersih & perawatan Mac, gratis.</b> 21 alat dalam satu app: Pindai Cerdas, Peta Ruang, Deep Clean, lampiran WhatsApp & Telegram, file besar & duplikat, uninstaller, malware, Speedtest, sampai monitor di menu bar. Semua berjalan di Mac, tanpa server, dan file dihapus ke Trash dulu.</p>
       <p>
@@ -107,10 +110,28 @@
         <a href="https://masadjie.github.io/djie-clean/"><img src="https://img.shields.io/badge/Website-C026D3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
       </p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://masadjie.github.io/djie-tv/"><img src="https://masadjie.github.io/djie-tv/beranda.jpg" alt="Djie TV" width="100%" /></a>
+      <h3>
+        <img src="https://masadjie.github.io/djie-tv/ikon.svg" width="28" align="top" alt="" />
+        <a href="https://github.com/masadjie/djie-tv">Djie TV</a> <sup>BARU · BETA</sup>
+      </h3>
+      <p><b>Launcher untuk TV Android.</b> Mengganti layar utama TV dengan pemandangan 3D yang ikut waktu dan cuaca, lengkap dengan jam shalat, 98 saluran TV online, mode anak ber-PIN, dan mode cozy dengan delapan suasana.</p>
+      <p>
+        <img src="https://img.shields.io/github/v/release/masadjie/djie-tv?style=flat-square&label=rilis&color=E0784A" alt="Rilis" />
+        <img src="https://img.shields.io/github/stars/masadjie/djie-tv?style=flat-square&color=E0784A" alt="Stars" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL ES" />
+      </p>
+      <p>
+        <a href="https://github.com/masadjie/djie-tv/releases/latest/download/djie-tv.apk"><img src="https://img.shields.io/badge/Unduh_APK-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Unduh APK" /></a>
+        <a href="https://masadjie.github.io/djie-tv/"><img src="https://img.shields.io/badge/Website-E0784A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+      </p>
+    </td>
   </tr>
 </table>
 
-<p align="center"><sub>Gratis · tanpa iklan · open source (MIT) — dibuat untuk dipakai sehari-hari.</sub></p>
+<p align="center"><sub>Gratis dan dibuat untuk dipakai sehari-hari. Djie Shell, Djie Cast, dan Djie Clean open source (MIT).</sub></p>
 
 ## 🚀 Proyek Lain
 
